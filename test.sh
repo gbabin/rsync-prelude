@@ -92,7 +92,7 @@ run() {
     fi
 }
 
-export PYTHONWARNINGS=default
+export PYTHONWARNINGS=error
 
 RSYNC_PRELUDE="$(pwd)/rsync-prelude"
 
